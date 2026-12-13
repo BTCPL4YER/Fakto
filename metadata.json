@@ -1,0 +1,6 @@
+{
+  "name": "MDocs",
+  "description": "Professional documents. Made simple. A document-generation platform for photocopy shops, printing businesses, construction companies, and artisans in Senegal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
